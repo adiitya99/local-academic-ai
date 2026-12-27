@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "question": "What subjects are taught in Semester VI?",
+    "type": "answerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 2,
+    "question": "What is the course code of Artificial Intelligence?",
+    "type": "answerable",
+    "difficulty": "easy"
+  },
+  {
+    "id": 3,
+    "question": "How many credits does NoSQL and MongoDB carry?",
+    "type": "answerable",
+    "difficulty": "easy"
+  },
+  {
+    "id": 4,
+    "question": "Which practical courses are offered in Semester VI?",
+    "type": "answerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 5,
+    "question": "What is the university placement percentage for 2026?",
+    "type": "unanswerable",
+    "difficulty": "unanswerable"
+  },
+  {
+    "id": 6,
+    "question": "What subjects are taught in Semester V?",
+    "type": "answerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 7,
+    "question": "What subjects are taught in Semester VII?",
+    "type": "answerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 8,
+    "question": "What is the course code of Artificial Intelligence Lab?",
+    "type": "answerable",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9,
+    "question": "How many total credits are there in Semester VI?",
+    "type": "answerable",
+    "difficulty": "easy"
+  },
+  {
+    "id": 10,
+    "question": "Does the curriculum include Deep Learning?",
+    "type": "answerable",
+    "difficulty": "easy"
+  },
+  {
+    "id": 11,
+    "question": "What is the university hostel fee?",
+    "type": "unanswerable",
+    "difficulty": "unanswerable"
+  },
+  {
+    "id": 13,
+    "question": "What is the course code of NoSQL and MongoDB?",
+    "type": "answerable",
+    "difficulty": "easy"
+  },
+  {
+    "id": 14,
+    "question": "Which skill enhancement courses are offered in Semester VI?",
+    "type": "answerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 15,
+    "question": "How many credits does Data Analytics Tools carry?",
+    "type": "answerable",
+    "difficulty": "easy"
+  },
+  {
+    "id": 16,
+    "question": "What is the university admission cutoff for 2026?",
+    "type": "unanswerable",
+    "difficulty": "unanswerable"
+  },
+  {
+    "id": 17,
+    "question": "Which multidisciplinary elective is offered in Semester VI?",
+    "type": "answerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 18,
+    "question": "What is the course code of Live Project-III?",
+    "type": "answerable",
+    "difficulty": "easy"
+  },
+  {
+    "id": 19,
+    "question": "How many credits does Artificial Intelligence Lab carry?",
+    "type": "answerable",
+    "difficulty": "easy"
+  },
+  {
+    "id": 20,
+    "question": "What is the university's annual tuition fee?",
+    "type": "unanswerable",
+    "difficulty": "unanswerable"
+  },
+  {
+    "id": 21,
+    "question": "Which professional electives are offered in Semester VI?",
+    "type": "answerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 22,
+    "question": "What is the course code of Data Analytics Tools?",
+    "type": "answerable",
+    "difficulty": "easy"
+  },
+  {
+    "id": 23,
+    "question": "How many credits does Professional Skills carry?",
+    "type": "answerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 24,
+    "question": "Who is the head of the university?",
+    "type": "unanswerable",
+    "difficulty": "unanswerable"
+  },
+  {
+    "id": 25,
+    "question": "Does Semester VI include an industry session?",
+    "type": "answerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 26,
+    "question": "What is the combined credit value of all Practical and Skill Enhancement courses in Semester VI?",
+    "type": "answerable",
+    "difficulty": "hard"
+  }
+]

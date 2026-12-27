@@ -1,0 +1,697 @@
+{
+    "summary": {
+        "total_questions": 25,
+        "correct": 25,
+        "incorrect": 0,
+        "answerability_accuracy_percent": 100.0,
+        "average_response_time_seconds": 1.609,
+        "total_response_time_seconds": 40.215,
+        "average_peak_python_memory_mb": 6.611,
+        "memory_measurement": "Python allocations measured using tracemalloc; excludes native and external process memory."
+    },
+    "results": [
+        {
+            "id": 1,
+            "question": "What subjects are taught in Semester VI?",
+            "expected_type": "answerable",
+            "answer": "In Semester VI, the following subjects are taught based on the provided document context:\n\n- Artificial Intelligence (COURSE CODE: 23CAM3002)\n- NoSQL and MongoDB (COURSE CODE: 24CAF3010)\n- Professional Elective-VI (COURSE CODE: 23CSPEXXX)\n- Professional Elective-VII (COURSE CODE: 23CSPEXXX)\n- Multidisciplinary Elective-III (COURSE CODE: 24MDCXX)\n- Artificial Intelligence Lab (COURSE CODE: 23CAM3116)\n- NoSQL and MongoDB Lab (COURSE CODE: 24CAF3012)\n- Professional Elective-VI lab (COURSE CODE: 23CSPEXXX)\n- Industry Session : Deep Learning (COURSE CODE: 23CAM3014)\n- Live Project-III & Industrial Visit (COURSE CODE: 23CS0304A)\n\nAdditionally, there is a Skill Enhancement Course titled \"Data Analytics Tools\" (COURSE CODE: 24CS0302D).",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 22
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 210
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 120
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 6.685,
+            "peak_python_memory_mb": 7.167
+        },
+        {
+            "id": 2,
+            "question": "What is the course code of Artificial Intelligence?",
+            "expected_type": "answerable",
+            "answer": "The course code of Artificial Intelligence is 23CAM3002.",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 120
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 126
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 24
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 22
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 1.005,
+            "peak_python_memory_mb": 6.853
+        },
+        {
+            "id": 3,
+            "question": "How many credits does NoSQL and MongoDB carry?",
+            "expected_type": "answerable",
+            "answer": "Based on the information provided in the syllabi, there is no specific mention of a course titled \"NoSQL and MongoDB\". The syllabi cover topics related to MongoDB, but not NoSQL in general. Therefore, I cannot determine how many credits this course carries. The syllabi mention MongoDB in the following courses:\n\n- 23CS2111: DATABASE MANAGEMENT SYSTEMS LAB\n- 23CS2112: DATABASE MANAGEMENT SYSTEMS LAB (for MDC-II)\n- 23CS2113: DATABASE MANAGEMENT SYSTEMS LAB (for MDC-III)\n\nNoSQL is not mentioned in any of these syllabi.",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 123
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 122
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 127
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 22
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 114
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 106
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 162
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 28
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 77
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 27
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 67
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 1
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 134
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 3.351,
+            "peak_python_memory_mb": 6.855
+        },
+        {
+            "id": 4,
+            "question": "Which practical courses are offered in Semester VI?",
+            "expected_type": "answerable",
+            "answer": "In Semester VI, the practical courses offered are:\n\n1. 23CAM3116 Artificial Intelligence Lab\n2. 24CAF3012 NoSQL and MongoDB Lab\n3. 23CSPEXXX Professional Elective-VI lab\n4. 23CAM3014 Industry Session : Deep Learning\n5. 23CS0304A Live Project-III & Industrial Visit LP**",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 22
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 210
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 1.723,
+            "peak_python_memory_mb": 6.905
+        },
+        {
+            "id": 5,
+            "question": "What is the university placement percentage for 2026?",
+            "expected_type": "unanswerable",
+            "answer": "I don't know based on the provided documents.",
+            "sources": [],
+            "abstained": true,
+            "passed": true,
+            "response_time_seconds": 0.749,
+            "peak_python_memory_mb": 6.85
+        },
+        {
+            "id": 6,
+            "question": "What subjects are taught in Semester V?",
+            "expected_type": "answerable",
+            "answer": "In Semester V, the following subjects are taught based on the provided document context:\n\n- Multidisciplinary Elective-II (COURSE CODE: 24MDC501)\n- Machine Learning Using R (COURSE CODE: 23CAM3001)\n- Essentials of Hadoop (COURSE CODE: 23CAF3005)\n- Professional Elective-IV (COURSE CODE: 23CSPEXXX)\n- Professional Elective-V (COURSE CODE: 23CSPEXXX)\n- Machine Learning Using R Lab (COURSE CODE: 23CAM3115)\n- Hadoop Lab (COURSE CODE: 23CAF3113)\n- Professional Elective-V Lab (COURSE CODE: 23CSPEXXX)\n- Professional Elective-IV Lab (COURSE CODE: 23CSPEXXX)\n- Live Project-I & Industrial Training (COURSE CODE: 23CS0303A)\n- Wearable Technology (COURSE CODE: 24CS0301A)\n- Presentation Skills (COURSE CODE: 23SS553)",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 21
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 207
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 104
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 4.413,
+            "peak_python_memory_mb": 6.911
+        },
+        {
+            "id": 7,
+            "question": "What subjects are taught in Semester VII?",
+            "expected_type": "answerable",
+            "answer": "In Semester VII, the following subjects are taught based on the provided documents:\n\n- Quantum Computing (Course Code: 24CAM4003)\n- Data Science (Course Code: 24CAF4005)\n- Deep Learning (Course Code: 24CS4001)\n- Professional Elective-VIII (Course Code: 23CSPEXXX)\n- Quantum Computing Lab (Course Code: 24CAM4007)\n- Data Science Lab (Course Code: 24CAF4009)\n- Industry Session: Blockchain (Course Code: 23CAM4011)\n- Live Project-III & Industrial Training (Course Code: 23CS4115A)\n- Minor Project (Course Code: 23CS4117A)\n- Interpersonal Skills: Strategies (Course Code: 23SS756)\n\nPlease note that the Professional Elective-VIII course (23CSPEXXX) is a Professional Elective course and not a specific subject.",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 213
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 23
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 132
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 3.966,
+            "peak_python_memory_mb": 6.917
+        },
+        {
+            "id": 8,
+            "question": "What is the course code of Artificial Intelligence Lab?",
+            "expected_type": "answerable",
+            "answer": "The course code of Artificial Intelligence Lab is 23CAM3116.",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 126
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 120
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 22
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 24
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 0.96,
+            "peak_python_memory_mb": 6.855
+        },
+        {
+            "id": 9,
+            "question": "How many total credits are there in Semester VI?",
+            "expected_type": "answerable",
+            "answer": "Total credits: 23",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 22
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 0.268,
+            "peak_python_memory_mb": 6.908
+        },
+        {
+            "id": 10,
+            "question": "Does the curriculum include Deep Learning?",
+            "expected_type": "answerable",
+            "answer": "Yes, the curriculum includes Deep Learning. The document provides detailed information about the course structure, objectives, and contents related to Deep Learning. It covers various aspects such as traditional machine learning techniques, deep learning architectures, deep sequence models, deep unsupervised learning, and deep reinforcement learning.",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 136
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 137
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 130
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 1.677,
+            "peak_python_memory_mb": 6.855
+        },
+        {
+            "id": 11,
+            "question": "What is the university hostel fee?",
+            "expected_type": "unanswerable",
+            "answer": "I don't know based on the provided documents.",
+            "sources": [],
+            "abstained": true,
+            "passed": true,
+            "response_time_seconds": 0.74,
+            "peak_python_memory_mb": 6.852
+        },
+        {
+            "id": 13,
+            "question": "What is the course code of NoSQL and MongoDB?",
+            "expected_type": "answerable",
+            "answer": "The course code of NoSQL and MongoDB is 24CAF3010.",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 122
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 123
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 127
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 106
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 0.973,
+            "peak_python_memory_mb": 6.855
+        },
+        {
+            "id": 14,
+            "question": "Which skill enhancement courses are offered in Semester VI?",
+            "expected_type": "answerable",
+            "answer": "In Semester VI, the skill enhancement course offered is:\n\n24CS0302D Data Analytics Tools",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 22
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 210
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 0.693,
+            "peak_python_memory_mb": 6.905
+        },
+        {
+            "id": 15,
+            "question": "How many credits does Data Analytics Tools carry?",
+            "expected_type": "answerable",
+            "answer": "Data Analytics Tools carries 1 credit in Semester VI.",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 22
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 0.0,
+            "peak_python_memory_mb": 0.0
+        },
+        {
+            "id": 16,
+            "question": "What is the university admission cutoff for 2026?",
+            "expected_type": "unanswerable",
+            "answer": "I don't know based on the provided documents.",
+            "sources": [],
+            "abstained": true,
+            "passed": true,
+            "response_time_seconds": 0.755,
+            "peak_python_memory_mb": 6.845
+        },
+        {
+            "id": 17,
+            "question": "Which multidisciplinary elective is offered in Semester VI?",
+            "expected_type": "answerable",
+            "answer": "The multidisciplinary elective offered in Semester VI is \"Multidisciplinary Elective-III\" (Course Code: 24MDCXX). This is indicated in the table provided, under the \"COURSE CODE\" column for the course with the code \"24MDCXX\" in SEMESTER – VI.",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 22
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 210
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 1.508,
+            "peak_python_memory_mb": 6.903
+        },
+        {
+            "id": 18,
+            "question": "What is the course code of Live Project-III?",
+            "expected_type": "answerable",
+            "answer": "The course code of Live Project-III is 23CS4115A.",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 143
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 117
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 22
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 131
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 21
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 0.94,
+            "peak_python_memory_mb": 6.856
+        },
+        {
+            "id": 19,
+            "question": "How many credits does Artificial Intelligence Lab carry?",
+            "expected_type": "answerable",
+            "answer": "Based on the information provided in the document, the course Artificial Intelligence Lab is not explicitly mentioned. The document lists various courses and their credits, but Artificial Intelligence Lab is not included in the list. Therefore, I cannot determine how many credits Artificial Intelligence Lab carries based on the given information.",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 126
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 22
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 120
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 24
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 121
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 18
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 1
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 17
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 15
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 162
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 16
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 242
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 165
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 12
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 26
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 130
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 28
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 164
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 25
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 1.94,
+            "peak_python_memory_mb": 6.854
+        },
+        {
+            "id": 20,
+            "question": "What is the university's annual tuition fee?",
+            "expected_type": "unanswerable",
+            "answer": "I don't know based on the provided documents.",
+            "sources": [],
+            "abstained": true,
+            "passed": true,
+            "response_time_seconds": 0.584,
+            "peak_python_memory_mb": 6.851
+        },
+        {
+            "id": 21,
+            "question": "Which professional electives are offered in Semester VI?",
+            "expected_type": "answerable",
+            "answer": "In Semester VI, the professional electives offered are:\n\n- 23CSPEXXX Professional Elective-VI\n- 23CSPEXXX Professional Elective-VII",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 22
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 210
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 0.962,
+            "peak_python_memory_mb": 6.906
+        },
+        {
+            "id": 22,
+            "question": "What is the course code of Data Analytics Tools?",
+            "expected_type": "answerable",
+            "answer": "The course code of Data Analytics Tools is CS4037.",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 179
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 187
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 139
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 132
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 106
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 0.905,
+            "peak_python_memory_mb": 6.853
+        },
+        {
+            "id": 23,
+            "question": "How many credits does Professional Skills carry?",
+            "expected_type": "answerable",
+            "answer": "Based on the information provided in the table, the Professional Skills (PE) course carries 3 credits. This can be seen in the \"Total (Skill Enhancement)\" row for the Professional Elective-I course (24CS2001), where the credits column shows 1. However, the question asks specifically about the Professional Skills (SEC) course, which is listed separately with 3 credits in the \"Total (Skill Enhancement)\" row. \n\nSo, Professional Skills (SEC) carries 3 credits.",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 12
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 210
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 21
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 211
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 20
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 15
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 162
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 23
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 5
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 13
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 26
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 25
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 24
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 19
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 67
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 28
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 132
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 2.655,
+            "peak_python_memory_mb": 6.852
+        },
+        {
+            "id": 24,
+            "question": "Who is the head of the university?",
+            "expected_type": "unanswerable",
+            "answer": "I don't know based on the provided documents.",
+            "sources": [],
+            "abstained": true,
+            "passed": true,
+            "response_time_seconds": 0.611,
+            "peak_python_memory_mb": 6.846
+        },
+        {
+            "id": 25,
+            "question": "Does Semester VI include an industry session?",
+            "expected_type": "answerable",
+            "answer": "Yes, Semester VI includes an industry session. The relevant information is provided in the document on Source Page 210, where the course 23CAM3002 Artificial Intelligence has a practical component titled \"Artificial Intelligence Lab\" with 2 hours per week. Additionally, the document on Source Page 22 mentions a course titled \"Industry Session : Deep Learning\" with 2 hours per week in Semester VI.",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 22
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 210
+                },
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 120
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 1.876,
+            "peak_python_memory_mb": 6.909
+        },
+        {
+            "id": 26,
+            "question": "What is the combined credit value of all Practical and Skill Enhancement courses in Semester VI?",
+            "expected_type": "answerable",
+            "answer": "Semester VI courses (Source page: 22):\n- 23CAM3002 Artificial Intelligence: 3 credits\n- 24CAF3010 NoSQL and MongoDB: 3 credits\n- 23CSPEXXX Professional Elective-VI: 3 credits\n- 23CSPEXXX Professional Elective-VII: 4 credits\n- 24MDCXX Multidisciplinary Elective-III: 3 credits\n- 23CAM3116 Artificial Intelligence Lab: 1 credit\n- 24CAF3012 NoSQL and MongoDB Lab: 1 credit\n- 23CSPEXXX Professional Elective-VI lab: 1 credit\n- 23CAM3014 Industry Session : Deep Learning: 1 credit\n- 23CS0304A Live Project-III & Industrial Visit LP**: 1 credit\n- 24CS0302D Data Analytics Tools: 1 credit\nTotal credits: 23",
+            "sources": [
+                {
+                    "source": "SRM_CSE_Data_Science_AI_Curriculum.pdf",
+                    "page": 22
+                }
+            ],
+            "abstained": false,
+            "passed": true,
+            "response_time_seconds": 0.275,
+            "peak_python_memory_mb": 6.904
+        }
+    ]
+}

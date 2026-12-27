@@ -1,0 +1,96 @@
+﻿"id","question","expected_type","answer","source_pages","abstained","passed","response_time_seconds","peak_python_memory_mb"
+"1","What subjects are taught in Semester VI?","answerable","In Semester VI, the following subjects are taught based on the provided document context:
+
+- Artificial Intelligence (COURSE CODE: 23CAM3002)
+- NoSQL and MongoDB (COURSE CODE: 24CAF3010)
+- Professional Elective-VI (COURSE CODE: 23CSPEXXX)
+- Professional Elective-VII (COURSE CODE: 23CSPEXXX)
+- Multidisciplinary Elective-III (COURSE CODE: 24MDCXX)
+- Artificial Intelligence Lab (COURSE CODE: 23CAM3116)
+- NoSQL and MongoDB Lab (COURSE CODE: 24CAF3012)
+- Professional Elective-VI lab (COURSE CODE: 23CSPEXXX)
+- Industry Session : Deep Learning (COURSE CODE: 23CAM3014)
+- Live Project-III & Industrial Visit (COURSE CODE: 23CS0304A)
+
+Additionally, there is a Skill Enhancement Course titled ""Data Analytics Tools"" (COURSE CODE: 24CS0302D).","22;210;120","False","True","6.685","7.167"
+"2","What is the course code of Artificial Intelligence?","answerable","The course code of Artificial Intelligence is 23CAM3002.","120;126;24;22","False","True","1.005","6.853"
+"3","How many credits does NoSQL and MongoDB carry?","answerable","Based on the information provided in the syllabi, there is no specific mention of a course titled ""NoSQL and MongoDB"". The syllabi cover topics related to MongoDB, but not NoSQL in general. Therefore, I cannot determine how many credits this course carries. The syllabi mention MongoDB in the following courses:
+
+- 23CS2111: DATABASE MANAGEMENT SYSTEMS LAB
+- 23CS2112: DATABASE MANAGEMENT SYSTEMS LAB (for MDC-II)
+- 23CS2113: DATABASE MANAGEMENT SYSTEMS LAB (for MDC-III)
+
+NoSQL is not mentioned in any of these syllabi.","123;122;127;22;114;106;162;28;77;27;67;1;134","False","True","3.351","6.855"
+"4","Which practical courses are offered in Semester VI?","answerable","In Semester VI, the practical courses offered are:
+
+1. 23CAM3116 Artificial Intelligence Lab
+2. 24CAF3012 NoSQL and MongoDB Lab
+3. 23CSPEXXX Professional Elective-VI lab
+4. 23CAM3014 Industry Session : Deep Learning
+5. 23CS0304A Live Project-III & Industrial Visit LP**","22;210","False","True","1.723","6.905"
+"5","What is the university placement percentage for 2026?","unanswerable","I don't know based on the provided documents.","","True","True","0.749","6.85"
+"6","What subjects are taught in Semester V?","answerable","In Semester V, the following subjects are taught based on the provided document context:
+
+- Multidisciplinary Elective-II (COURSE CODE: 24MDC501)
+- Machine Learning Using R (COURSE CODE: 23CAM3001)
+- Essentials of Hadoop (COURSE CODE: 23CAF3005)
+- Professional Elective-IV (COURSE CODE: 23CSPEXXX)
+- Professional Elective-V (COURSE CODE: 23CSPEXXX)
+- Machine Learning Using R Lab (COURSE CODE: 23CAM3115)
+- Hadoop Lab (COURSE CODE: 23CAF3113)
+- Professional Elective-V Lab (COURSE CODE: 23CSPEXXX)
+- Professional Elective-IV Lab (COURSE CODE: 23CSPEXXX)
+- Live Project-I & Industrial Training (COURSE CODE: 23CS0303A)
+- Wearable Technology (COURSE CODE: 24CS0301A)
+- Presentation Skills (COURSE CODE: 23SS553)","21;207;104","False","True","4.413","6.911"
+"7","What subjects are taught in Semester VII?","answerable","In Semester VII, the following subjects are taught based on the provided documents:
+
+- Quantum Computing (Course Code: 24CAM4003)
+- Data Science (Course Code: 24CAF4005)
+- Deep Learning (Course Code: 24CS4001)
+- Professional Elective-VIII (Course Code: 23CSPEXXX)
+- Quantum Computing Lab (Course Code: 24CAM4007)
+- Data Science Lab (Course Code: 24CAF4009)
+- Industry Session: Blockchain (Course Code: 23CAM4011)
+- Live Project-III & Industrial Training (Course Code: 23CS4115A)
+- Minor Project (Course Code: 23CS4117A)
+- Interpersonal Skills: Strategies (Course Code: 23SS756)
+
+Please note that the Professional Elective-VIII course (23CSPEXXX) is a Professional Elective course and not a specific subject.","213;23;132","False","True","3.966","6.917"
+"8","What is the course code of Artificial Intelligence Lab?","answerable","The course code of Artificial Intelligence Lab is 23CAM3116.","126;120;22;24","False","True","0.96","6.855"
+"9","How many total credits are there in Semester VI?","answerable","Total credits: 23","22","False","True","0.268","6.908"
+"10","Does the curriculum include Deep Learning?","answerable","Yes, the curriculum includes Deep Learning. The document provides detailed information about the course structure, objectives, and contents related to Deep Learning. It covers various aspects such as traditional machine learning techniques, deep learning architectures, deep sequence models, deep unsupervised learning, and deep reinforcement learning.","136;137;130","False","True","1.677","6.855"
+"11","What is the university hostel fee?","unanswerable","I don't know based on the provided documents.","","True","True","0.74","6.852"
+"13","What is the course code of NoSQL and MongoDB?","answerable","The course code of NoSQL and MongoDB is 24CAF3010.","122;123;127;106","False","True","0.973","6.855"
+"14","Which skill enhancement courses are offered in Semester VI?","answerable","In Semester VI, the skill enhancement course offered is:
+
+24CS0302D Data Analytics Tools","22;210","False","True","0.693","6.905"
+"15","How many credits does Data Analytics Tools carry?","answerable","Data Analytics Tools carries 1 credit in Semester VI.","22","False","True","0.0","0.0"
+"16","What is the university admission cutoff for 2026?","unanswerable","I don't know based on the provided documents.","","True","True","0.755","6.845"
+"17","Which multidisciplinary elective is offered in Semester VI?","answerable","The multidisciplinary elective offered in Semester VI is ""Multidisciplinary Elective-III"" (Course Code: 24MDCXX). This is indicated in the table provided, under the ""COURSE CODE"" column for the course with the code ""24MDCXX"" in SEMESTER â€“ VI.","22;210","False","True","1.508","6.903"
+"18","What is the course code of Live Project-III?","answerable","The course code of Live Project-III is 23CS4115A.","143;117;22;131;21","False","True","0.94","6.856"
+"19","How many credits does Artificial Intelligence Lab carry?","answerable","Based on the information provided in the document, the course Artificial Intelligence Lab is not explicitly mentioned. The document lists various courses and their credits, but Artificial Intelligence Lab is not included in the list. Therefore, I cannot determine how many credits Artificial Intelligence Lab carries based on the given information.","126;22;120;24;121;18;1;17;15;162;16;242;165;12;26;130;28;164;25","False","True","1.94","6.854"
+"20","What is the university's annual tuition fee?","unanswerable","I don't know based on the provided documents.","","True","True","0.584","6.851"
+"21","Which professional electives are offered in Semester VI?","answerable","In Semester VI, the professional electives offered are:
+
+- 23CSPEXXX Professional Elective-VI
+- 23CSPEXXX Professional Elective-VII","22;210","False","True","0.962","6.906"
+"22","What is the course code of Data Analytics Tools?","answerable","The course code of Data Analytics Tools is CS4037.","179;187;139;132;106","False","True","0.905","6.853"
+"23","How many credits does Professional Skills carry?","answerable","Based on the information provided in the table, the Professional Skills (PE) course carries 3 credits. This can be seen in the ""Total (Skill Enhancement)"" row for the Professional Elective-I course (24CS2001), where the credits column shows 1. However, the question asks specifically about the Professional Skills (SEC) course, which is listed separately with 3 credits in the ""Total (Skill Enhancement)"" row. 
+
+So, Professional Skills (SEC) carries 3 credits.","12;210;21;211;20;15;162;23;5;13;26;25;24;19;67;28;132","False","True","2.655","6.852"
+"24","Who is the head of the university?","unanswerable","I don't know based on the provided documents.","","True","True","0.611","6.846"
+"25","Does Semester VI include an industry session?","answerable","Yes, Semester VI includes an industry session. The relevant information is provided in the document on Source Page 210, where the course 23CAM3002 Artificial Intelligence has a practical component titled ""Artificial Intelligence Lab"" with 2 hours per week. Additionally, the document on Source Page 22 mentions a course titled ""Industry Session : Deep Learning"" with 2 hours per week in Semester VI.","22;210;120","False","True","1.876","6.909"
+"26","What is the combined credit value of all Practical and Skill Enhancement courses in Semester VI?","answerable","Semester VI courses (Source page: 22):
+- 23CAM3002 Artificial Intelligence: 3 credits
+- 24CAF3010 NoSQL and MongoDB: 3 credits
+- 23CSPEXXX Professional Elective-VI: 3 credits
+- 23CSPEXXX Professional Elective-VII: 4 credits
+- 24MDCXX Multidisciplinary Elective-III: 3 credits
+- 23CAM3116 Artificial Intelligence Lab: 1 credit
+- 24CAF3012 NoSQL and MongoDB Lab: 1 credit
+- 23CSPEXXX Professional Elective-VI lab: 1 credit
+- 23CAM3014 Industry Session : Deep Learning: 1 credit
+- 23CS0304A Live Project-III & Industrial Visit LP**: 1 credit
+- 24CS0302D Data Analytics Tools: 1 credit
+Total credits: 23","22","False","True","0.275","6.904"
