@@ -1,0 +1,49 @@
+REDUCATE.AI — WEEK 1 BUILD NOTE
+
+Project: Local Academic AI Assistant
+Role: AI and Data Science Intern Assignment
+
+1. PROJECT SUMMARY
+Built a local document question-answering assistant using an open-source language model. The system answers questions from a university curriculum PDF and provides source-page references.
+
+2. TOOLS AND TECHNOLOGIES
+- Python 3.10
+- Ollama
+- Qwen 2.5 3B
+- ChromaDB
+- Embeddings and hybrid retrieval
+- FastAPI
+- Streamlit
+- PyMuPDF
+- Git and GitHub
+
+3. WEEK 1 BUILD
+- Set up a local inference environment.
+- Implemented PDF text extraction and chunking.
+- Created document indexing and retrieval.
+- Implemented question answering with source references.
+- Added an abstention mechanism for questions unsupported by the document.
+- Built a Streamlit interface and FastAPI backend.
+- Created a 25-question evaluation set.
+
+4. EVALUATION
+- Questions tested: 25
+- Evaluator checks passed: 25/25
+- Answerability classification accuracy: 100%
+- Average response time: 1.609 seconds
+- Average Python memory allocation: 6.611 MB
+- Unanswerable questions correctly rejected: 5/5
+
+Memory measurement uses tracemalloc and excludes native model and external process memory.
+
+5. LIMITATIONS
+The evaluation score measures expected answerability behaviour, not independently verified factual accuracy. The university shortlist requires further verification of AI research, placement and accreditation evidence. Demo video was not completed.
+
+6. TIME SPENT
+[Enter actual time spent]
+
+7. NEXT IMPROVEMENTS
+- Validate factual accuracy with manual review.
+- Improve retrieval and citation quality.
+- Verify university scoring evidence.
+- Record the product demonstration.
